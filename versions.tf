@@ -1,6 +1,6 @@
 terraform {
   cloud {
-    organization = "reyatf"
+    organization = "shivtf"
 
     workspaces {
       name = "terraform-hcp-wp"
